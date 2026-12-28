@@ -1,5 +1,8 @@
 # Rune Price Checker for Scalpel
 
+> [!IMPORTANT]
+> This plugin is now part of [**Stash Ninja**](https://github.com/portlek/scalpel-stash-ninja), which also prices the stash, the inventory and the Currency Exchange. It gets no more updates here: install Stash Ninja instead, and remove this one.
+
 A [Scalpel](https://github.com/scalpelpoe/scalpel) plugin for Path of Exile 2 that shows a poe.ninja price next to each reward on the **Runeshape Combinations** screen, like Exile UI's [Rune-Ninja](https://github.com/Lailloken/Exile-UI/wiki/Rune%E2%80%90Ninja).
 
 Press the hotkey while the list is open:
